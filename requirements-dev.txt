@@ -1,0 +1,7 @@
+# Development / CI tools (not needed to run AEGIS). Install: pip install -r requirements-dev.txt
+pytest>=8
+pyinstaller>=6
+bandit>=1.7
+pip-audit>=2.7
+jsonschema>=4.21
+referencing>=0.34

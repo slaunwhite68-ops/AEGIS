@@ -1,0 +1,25 @@
+# Exact versions this build was tested with (Linux x86-64, Python 3.13).
+PySide6==6.12.1
+PySide6_Essentials==6.12.1
+PySide6_Addons==6.12.1
+shiboken6==6.12.1
+matplotlib==3.11.2
+numpy==2.5.3
+networkx==3.7
+cryptography==50.0.1
+reportlab==5.0.1
+pillow==13.0.0.post1
+contourpy==1.4.0
+cycler==0.12.1
+fonttools==4.67.0
+kiwisolver==1.5.1
+packaging==26.3
+pyparsing==3.3.3
+python-dateutil==2.9.0.post0
+six==1.17.0
+cffi==2.1.1
+pycparser==3.0
+charset-normalizer==3.5.1
+fpylll==0.6.4
+pytest==9.1.1
+pyinstaller==6.22.3

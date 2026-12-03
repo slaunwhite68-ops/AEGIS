@@ -1,0 +1,33 @@
+64 0 SIQS ok True 0.44
+64 0 GNFS-line ok True {'polyselect_s': 0.06, 'factorbase_s': 0.21, 'sieve_s': 0.91, 'filter_s': 0.69, 'linalg_s': 0.37, 'sqrt_s': 0.22, 'total_s': 2.48} {'rows': 785, 'cols': 694, 'weight': 19676, 'dependencies': 48} 785
+64 0 GNFS-lattice ok True {'polyselect_s': 0.03, 'factorbase_s': 0.14, 'sieve_s': 10.28, 'filter_s': 0.71, 'linalg_s': 0.58, 'sqrt_s': 0.05, 'total_s': 11.8} {'rows': 1070, 'cols': 893, 'weight': 28784, 'dependencies': 48} 1070
+64 1 SIQS ok True 0.31
+64 1 GNFS-line ok True {'polyselect_s': 0.03, 'factorbase_s': 0.13, 'sieve_s': 4.77, 'filter_s': 0.77, 'linalg_s': 0.45, 'sqrt_s': 0.13, 'total_s': 6.29} {'rows': 767, 'cols': 744, 'weight': 19490, 'dependencies': 48} 767
+64 1 GNFS-lattice ok True {'polyselect_s': 0.06, 'factorbase_s': 0.18, 'sieve_s': 18.23, 'filter_s': 0.74, 'linalg_s': 0.57, 'sqrt_s': 0.09, 'total_s': 19.88} {'rows': 1092, 'cols': 946, 'weight': 29261, 'dependencies': 48} 1092
+72 0 SIQS ok True 0.45
+72 0 GNFS-line ok True {'polyselect_s': 0.03, 'factorbase_s': 0.26, 'sieve_s': 7.92, 'filter_s': 1.01, 'linalg_s': 0.86, 'sqrt_s': 0.04, 'total_s': 10.15} {'rows': 1178, 'cols': 1153, 'weight': 30878, 'dependencies': 48} 1178
+72 0 GNFS-lattice ok True {'polyselect_s': 0.05, 'factorbase_s': 0.44, 'sieve_s': 57.03, 'filter_s': 1.36, 'linalg_s': 1.1, 'sqrt_s': 0.15, 'total_s': 60.15} {'rows': 1414, 'cols': 1329, 'weight': 39239, 'dependencies': 48} 1414
+72 1 SIQS ok True 1.19
+72 1 GNFS-line ok True {'polyselect_s': 0.04, 'factorbase_s': 0.29, 'sieve_s': 17.0, 'filter_s': 1.2, 'linalg_s': 0.57, 'sqrt_s': 0.07, 'total_s': 19.18} {'rows': 1153, 'cols': 1130, 'weight': 30503, 'dependencies': 48} 1153
+72 1 GNFS-lattice ok True {'polyselect_s': 0.04, 'factorbase_s': 0.25, 'sieve_s': 63.76, 'filter_s': 1.26, 'linalg_s': 0.79, 'sqrt_s': 0.07, 'total_s': 66.18} {'rows': 1251, 'cols': 1227, 'weight': 34660, 'dependencies': 48} 1251
+80 0 SIQS ok True 0.39
+80 0 GNFS-line ok True {'polyselect_s': 0.04, 'factorbase_s': 0.44, 'sieve_s': 30.96, 'filter_s': 1.62, 'linalg_s': 1.26, 'sqrt_s': 0.12, 'total_s': 34.47} {'rows': 1631, 'cols': 1604, 'weight': 43802, 'dependencies': 48} 1631
+80 0 GNFS-lattice ok True {'polyselect_s': 0.06, 'factorbase_s': 0.42, 'sieve_s': 105.2, 'filter_s': 2.22, 'linalg_s': 2.19, 'sqrt_s': 0.5, 'total_s': 110.62} {'rows': 1819, 'cols': 1757, 'weight': 51235, 'dependencies': 48} 1819
+80 1 SIQS ok True 0.45
+80 1 GNFS-line ok True {'polyselect_s': 0.04, 'factorbase_s': 0.42, 'sieve_s': 34.77, 'filter_s': 1.3, 'linalg_s': 1.29, 'sqrt_s': 0.18, 'total_s': 38.04} {'rows': 1628, 'cols': 1602, 'weight': 43519, 'dependencies': 48} 1628
+80 1 GNFS-lattice ok True {'polyselect_s': 0.05, 'factorbase_s': 0.51, 'sieve_s': 118.61, 'filter_s': 1.53, 'linalg_s': 1.76, 'sqrt_s': 0.3, 'total_s': 122.8} {'rows': 1847, 'cols': 1765, 'weight': 51590, 'dependencies': 48} 1847
+88 0 SIQS ok True 0.64
+88 0 GNFS-line ok True {'polyselect_s': 0.04, 'factorbase_s': 0.59, 'sieve_s': 79.31, 'filter_s': 2.52, 'linalg_s': 2.97, 'sqrt_s': 0.18, 'total_s': 85.67} {'rows': 2376, 'cols': 2354, 'weight': 65133, 'dependencies': 48} 2376
+88 0 GNFS-lattice ok True {'polyselect_s': 0.06, 'factorbase_s': 0.86, 'sieve_s': 407.48, 'filter_s': 2.77, 'linalg_s': 5.15, 'sqrt_s': 0.5, 'total_s': 416.86} {'rows': 2826, 'cols': 2716, 'weight': 81739, 'dependencies': 48} 2826
+88 1 SIQS ok True 0.69
+88 1 GNFS-line ok True {'polyselect_s': 0.04, 'factorbase_s': 0.67, 'sieve_s': 12.51, 'filter_s': 2.48, 'linalg_s': 2.24, 'sqrt_s': 0.25, 'total_s': 18.23} {'rows': 2370, 'cols': 2316, 'weight': 61380, 'dependencies': 48} 2370
+88 1 GNFS-lattice ok True {'polyselect_s': 0.04, 'factorbase_s': 0.78, 'sieve_s': 228.0, 'filter_s': 4.01, 'linalg_s': 5.39, 'sqrt_s': 0.44, 'total_s': 238.74} {'rows': 3046, 'cols': 2841, 'weight': 85605, 'dependencies': 48} 3046
+96 0 SIQS ok True 1.67
+96 0 GNFS-line ok True {'polyselect_s': 0.05, 'factorbase_s': 1.45, 'sieve_s': 168.29, 'filter_s': 3.23, 'linalg_s': 4.49, 'sqrt_s': 0.2, 'total_s': 177.81} {'rows': 3141, 'cols': 3117, 'weight': 88548, 'dependencies': 48} 3141
+96 1 SIQS ok True 1.1
+96 1 GNFS-line ok True {'polyselect_s': 0.05, 'factorbase_s': 1.16, 'sieve_s': 320.35, 'filter_s': 3.52, 'linalg_s': 4.85, 'sqrt_s': 0.16, 'total_s': 330.17} {'rows': 3648, 'cols': 3628, 'weight': 102129, 'dependencies': 48} 3648
+104 0 SIQS ok True 2.49
+104 0 GNFS-line ok True {'polyselect_s': 0.04, 'factorbase_s': 1.44, 'sieve_s': 19.31, 'filter_s': 5.5, 'linalg_s': 5.19, 'sqrt_s': 0.16, 'total_s': 31.73} {'rows': 4028, 'cols': 3938, 'weight': 108394, 'dependencies': 48} 4028
+104 1 SIQS ok True 1.54
+104 1 GNFS-line timeout False {'polyselect_s': 0.05, 'factorbase_s': 1.86, 'sieve_s': 3599.21} {} 4996
+done 32

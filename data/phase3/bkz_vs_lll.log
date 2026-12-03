@@ -1,0 +1,577 @@
+32b_n24_k0 0 phase2_float_lll same t=0.02s rhf=1.1325 med_log2z=248.7 rels 0
+32b_n24_k0 0 phase2_int_lll same t=0.14s rhf=1.0065 med_log2z=31.2 rels 0
+32b_n24_k0 0 fplll_lll same t=0.00s rhf=1.0065 med_log2z=31.2 rels 0
+32b_n24_k0 0 fplll_bkz_10 same t=0.00s rhf=1.0065 med_log2z=30.5 rels 0
+32b_n24_k0 0 fplll_bkz_20 same t=0.00s rhf=1.0065 med_log2z=30.5 rels 0
+32b_n24_k0 1 phase2_float_lll same t=0.03s rhf=1.1516 med_log2z=37.0 rels 0
+32b_n24_k0 1 phase2_int_lll same t=0.09s rhf=1.0068 med_log2z=33.0 rels 0
+32b_n24_k0 1 fplll_lll same t=0.00s rhf=1.0068 med_log2z=33.0 rels 0
+32b_n24_k0 1 fplll_bkz_10 same t=0.00s rhf=1.0068 med_log2z=34.6 rels 0
+32b_n24_k0 1 fplll_bkz_20 same t=0.00s rhf=1.0068 med_log2z=33.0 rels 0
+32b_n24_k1 0 phase2_float_lll same t=0.04s rhf=1.1043 med_log2z=47.9 rels 0
+32b_n24_k1 0 phase2_int_lll same t=0.12s rhf=1.0122 med_log2z=35.0 rels 0
+32b_n24_k1 0 fplll_lll same t=0.00s rhf=1.0122 med_log2z=35.0 rels 0
+32b_n24_k1 0 fplll_bkz_10 same t=0.00s rhf=1.0122 med_log2z=33.6 rels 0
+32b_n24_k1 0 fplll_bkz_20 same t=0.00s rhf=1.0122 med_log2z=40.3 rels 0
+32b_n24_k1 1 phase2_float_lll same t=0.02s rhf=1.1245 med_log2z=59.7 rels 0
+32b_n24_k1 1 phase2_int_lll same t=0.10s rhf=1.0101 med_log2z=29.9 rels 0
+32b_n24_k1 1 fplll_lll same t=0.00s rhf=1.0101 med_log2z=29.9 rels 0
+32b_n24_k1 1 fplll_bkz_10 same t=0.00s rhf=1.0101 med_log2z=33.3 rels 0
+32b_n24_k1 1 fplll_bkz_20 same t=0.00s rhf=1.0101 med_log2z=31.6 rels 0
+32b_n24_k2 0 phase2_float_lll same t=0.03s rhf=1.1391 med_log2z=59.2 rels 0
+32b_n24_k2 0 phase2_int_lll same t=0.14s rhf=1.0132 med_log2z=36.9 rels 0
+32b_n24_k2 0 fplll_lll same t=0.00s rhf=1.0132 med_log2z=36.9 rels 0
+32b_n24_k2 0 fplll_bkz_10 same t=0.00s rhf=1.0097 med_log2z=33.4 rels 0
+32b_n24_k2 0 fplll_bkz_20 same t=0.00s rhf=1.0093 med_log2z=42.2 rels 0
+32b_n24_k2 1 phase2_float_lll same t=0.02s rhf=1.1668 med_log2z=59.0 rels 0
+32b_n24_k2 1 phase2_int_lll same t=0.10s rhf=1.0068 med_log2z=33.0 rels 0
+32b_n24_k2 1 fplll_lll same t=0.00s rhf=1.0068 med_log2z=33.0 rels 0
+32b_n24_k2 1 fplll_bkz_10 same t=0.00s rhf=1.0068 med_log2z=33.2 rels 0
+32b_n24_k2 1 fplll_bkz_20 same t=0.00s rhf=1.0068 med_log2z=33.2 rels 0
+32b_n48_k0 0 phase2_float_lll same t=0.09s rhf=1.0775 med_log2z=56.5 rels 0
+32b_n48_k0 0 phase2_int_lll same t=0.55s rhf=0.9975 med_log2z=64.6 rels 0
+32b_n48_k0 0 fplll_lll same t=0.00s rhf=0.9975 med_log2z=64.6 rels 0
+32b_n48_k0 0 fplll_bkz_10 same t=0.01s rhf=0.9975 med_log2z=48.6 rels 1
+32b_n48_k0 0 fplll_bkz_20 same t=0.01s rhf=0.9975 med_log2z=62.3 rels 1
+32b_n48_k0 0 fplll_bkz_30 same t=0.01s rhf=0.9975 med_log2z=62.3 rels 1
+32b_n48_k0 0 fplll_bkz_40 same t=0.01s rhf=0.9975 med_log2z=62.3 rels 1
+32b_n48_k0 1 phase2_float_lll same t=0.06s rhf=1.1002 med_log2z=108.1 rels 0
+32b_n48_k0 1 phase2_int_lll same t=0.50s rhf=1.0037 med_log2z=57.3 rels 0
+32b_n48_k0 1 fplll_lll same t=0.00s rhf=1.0037 med_log2z=57.3 rels 0
+32b_n48_k0 1 fplll_bkz_10 same t=0.01s rhf=1.0026 med_log2z=61.9 rels 0
+32b_n48_k0 1 fplll_bkz_20 same t=0.01s rhf=1.0026 med_log2z=61.9 rels 0
+32b_n48_k0 1 fplll_bkz_30 same t=0.01s rhf=1.0026 med_log2z=61.9 rels 0
+32b_n48_k0 1 fplll_bkz_40 same t=0.01s rhf=1.0026 med_log2z=61.9 rels 0
+32b_n48_k1 0 phase2_float_lll same t=0.06s rhf=1.0559 med_log2z=54.1 rels 0
+32b_n48_k1 0 phase2_int_lll same t=0.58s rhf=1.0010 med_log2z=59.2 rels 0
+32b_n48_k1 0 fplll_lll same t=0.00s rhf=1.0010 med_log2z=65.1 rels 0
+32b_n48_k1 0 fplll_bkz_10 same t=0.01s rhf=1.0010 med_log2z=65.4 rels 0
+32b_n48_k1 0 fplll_bkz_20 same t=0.01s rhf=1.0010 med_log2z=65.4 rels 0
+32b_n48_k1 0 fplll_bkz_30 same t=0.01s rhf=1.0010 med_log2z=65.4 rels 0
+32b_n48_k1 0 fplll_bkz_40 same t=0.01s rhf=1.0010 med_log2z=65.4 rels 0
+32b_n48_k1 1 phase2_float_lll same t=0.07s rhf=1.0838 med_log2z=66.8 rels 0
+32b_n48_k1 1 phase2_int_lll same t=0.44s rhf=1.0029 med_log2z=55.9 rels 0
+32b_n48_k1 1 fplll_lll same t=0.00s rhf=1.0029 med_log2z=55.9 rels 0
+32b_n48_k1 1 fplll_bkz_10 same t=0.01s rhf=1.0005 med_log2z=54.3 rels 0
+32b_n48_k1 1 fplll_bkz_20 same t=0.01s rhf=1.0005 med_log2z=49.0 rels 0
+32b_n48_k1 1 fplll_bkz_30 same t=0.01s rhf=1.0005 med_log2z=49.0 rels 0
+32b_n48_k1 1 fplll_bkz_40 same t=0.01s rhf=1.0005 med_log2z=49.0 rels 0
+32b_n48_k2 0 phase2_float_lll same t=0.07s rhf=1.0831 med_log2z=57.0 rels 0
+32b_n48_k2 0 phase2_int_lll same t=0.51s rhf=1.0013 med_log2z=54.3 rels 0
+32b_n48_k2 0 fplll_lll same t=0.00s rhf=1.0013 med_log2z=54.3 rels 0
+32b_n48_k2 0 fplll_bkz_10 same t=0.01s rhf=1.0003 med_log2z=63.0 rels 0
+32b_n48_k2 0 fplll_bkz_20 same t=0.01s rhf=1.0003 med_log2z=55.1 rels 0
+32b_n48_k2 0 fplll_bkz_30 same t=0.01s rhf=1.0003 med_log2z=64.8 rels 0
+32b_n48_k2 0 fplll_bkz_40 same t=0.01s rhf=1.0003 med_log2z=64.8 rels 0
+32b_n48_k2 1 phase2_float_lll same t=0.06s rhf=1.0868 med_log2z=50.2 rels 0
+32b_n48_k2 1 phase2_int_lll same t=0.68s rhf=1.0020 med_log2z=58.5 rels 0
+32b_n48_k2 1 fplll_lll same t=0.00s rhf=1.0020 med_log2z=58.5 rels 0
+32b_n48_k2 1 fplll_bkz_10 same t=0.01s rhf=1.0020 med_log2z=66.5 rels 0
+32b_n48_k2 1 fplll_bkz_20 same t=0.01s rhf=1.0020 med_log2z=66.5 rels 0
+32b_n48_k2 1 fplll_bkz_30 same t=0.01s rhf=1.0020 med_log2z=66.5 rels 0
+32b_n48_k2 1 fplll_bkz_40 same t=0.01s rhf=1.0020 med_log2z=66.5 rels 0
+40b_n24_k0 0 phase2_float_lll same t=0.02s rhf=1.3482 med_log2z=3706.7 rels 0
+40b_n24_k0 0 phase2_int_lll same t=0.17s rhf=1.0118 med_log2z=51.3 rels 0
+40b_n24_k0 0 fplll_lll same t=0.00s rhf=1.0118 med_log2z=50.4 rels 0
+40b_n24_k0 0 fplll_bkz_10 same t=0.00s rhf=1.0089 med_log2z=53.4 rels 0
+40b_n24_k0 0 fplll_bkz_20 same t=0.00s rhf=1.0089 med_log2z=60.2 rels 0
+40b_n24_k0 1 phase2_float_lll same t=0.02s rhf=1.3242 med_log2z=2587.2 rels 0
+40b_n24_k0 1 phase2_int_lll same t=0.13s rhf=1.0169 med_log2z=43.4 rels 0
+40b_n24_k0 1 fplll_lll same t=0.00s rhf=1.0169 med_log2z=43.4 rels 0
+40b_n24_k0 1 fplll_bkz_10 same t=0.00s rhf=1.0107 med_log2z=30.5 rels 0
+40b_n24_k0 1 fplll_bkz_20 same t=0.00s rhf=1.0107 med_log2z=38.7 rels 0
+40b_n24_k1 0 phase2_float_lll same t=0.01s rhf=1.6353 med_log2z=42723.5 rels 0
+40b_n24_k1 0 phase2_int_lll same t=0.17s rhf=1.0137 med_log2z=60.7 rels 0
+40b_n24_k1 0 fplll_lll same t=0.00s rhf=1.0137 med_log2z=60.7 rels 0
+40b_n24_k1 0 fplll_bkz_10 same t=0.00s rhf=1.0137 med_log2z=61.1 rels 0
+40b_n24_k1 0 fplll_bkz_20 same t=0.00s rhf=1.0137 med_log2z=55.0 rels 0
+40b_n24_k1 1 phase2_float_lll same t=0.02s rhf=1.6260 med_log2z=33701.1 rels 0
+40b_n24_k1 1 phase2_int_lll same t=0.16s rhf=1.0137 med_log2z=49.3 rels 0
+40b_n24_k1 1 fplll_lll same t=0.00s rhf=1.0137 med_log2z=49.3 rels 0
+40b_n24_k1 1 fplll_bkz_10 same t=0.00s rhf=1.0131 med_log2z=60.1 rels 0
+40b_n24_k1 1 fplll_bkz_20 same t=0.00s rhf=1.0103 med_log2z=53.6 rels 0
+40b_n24_k2 0 phase2_float_lll same t=0.02s rhf=1.1774 med_log2z=289.8 rels 0
+40b_n24_k2 0 phase2_int_lll same t=0.17s rhf=1.0130 med_log2z=36.0 rels 0
+40b_n24_k2 0 fplll_lll same t=0.00s rhf=1.0130 med_log2z=36.0 rels 0
+40b_n24_k2 0 fplll_bkz_10 same t=0.00s rhf=1.0130 med_log2z=35.6 rels 0
+40b_n24_k2 0 fplll_bkz_20 same t=0.00s rhf=1.0130 med_log2z=35.6 rels 0
+40b_n24_k2 1 phase2_float_lll same t=0.02s rhf=1.1836 med_log2z=301.4 rels 0
+40b_n24_k2 1 phase2_int_lll same t=0.13s rhf=1.0111 med_log2z=55.0 rels 0
+40b_n24_k2 1 fplll_lll same t=0.00s rhf=1.0111 med_log2z=55.0 rels 0
+40b_n24_k2 1 fplll_bkz_10 same t=0.00s rhf=1.0111 med_log2z=52.6 rels 0
+40b_n24_k2 1 fplll_bkz_20 same t=0.00s rhf=1.0111 med_log2z=44.3 rels 0
+40b_n48_k0 0 phase2_float_lll same t=0.06s rhf=1.1146 med_log2z=637.5 rels 0
+40b_n48_k0 0 phase2_int_lll same t=0.58s rhf=1.0041 med_log2z=64.7 rels 0
+40b_n48_k0 0 fplll_lll same t=0.00s rhf=1.0041 med_log2z=64.7 rels 0
+40b_n48_k0 0 fplll_bkz_10 same t=0.02s rhf=1.0041 med_log2z=61.5 rels 0
+40b_n48_k0 0 fplll_bkz_20 same t=0.01s rhf=1.0041 med_log2z=60.4 rels 0
+40b_n48_k0 0 fplll_bkz_30 same t=0.01s rhf=1.0041 med_log2z=60.4 rels 0
+40b_n48_k0 0 fplll_bkz_40 same t=0.01s rhf=1.0041 med_log2z=60.4 rels 0
+40b_n48_k0 1 phase2_float_lll same t=0.06s rhf=1.1097 med_log2z=569.5 rels 0
+40b_n48_k0 1 phase2_int_lll same t=0.68s rhf=1.0068 med_log2z=71.1 rels 0
+40b_n48_k0 1 fplll_lll same t=0.00s rhf=1.0061 med_log2z=64.4 rels 0
+40b_n48_k0 1 fplll_bkz_10 same t=0.01s rhf=1.0035 med_log2z=61.4 rels 0
+40b_n48_k0 1 fplll_bkz_20 same t=0.01s rhf=1.0035 med_log2z=63.5 rels 0
+40b_n48_k0 1 fplll_bkz_30 same t=0.01s rhf=1.0035 med_log2z=61.0 rels 0
+40b_n48_k0 1 fplll_bkz_40 same t=0.01s rhf=1.0035 med_log2z=61.0 rels 0
+40b_n48_k1 0 phase2_float_lll same t=0.05s rhf=1.2456 med_log2z=98341.8 rels 0
+40b_n48_k1 0 phase2_int_lll same t=0.63s rhf=1.0052 med_log2z=59.0 rels 0
+40b_n48_k1 0 fplll_lll same t=0.00s rhf=1.0052 med_log2z=59.0 rels 0
+40b_n48_k1 0 fplll_bkz_10 same t=0.01s rhf=1.0052 med_log2z=56.0 rels 0
+40b_n48_k1 0 fplll_bkz_20 same t=0.01s rhf=1.0052 med_log2z=66.6 rels 0
+40b_n48_k1 0 fplll_bkz_30 same t=0.01s rhf=1.0052 med_log2z=65.1 rels 0
+40b_n48_k1 0 fplll_bkz_40 same t=0.01s rhf=1.0052 med_log2z=65.1 rels 0
+40b_n48_k1 1 phase2_float_lll same t=0.05s rhf=1.2729 med_log2z=61578.0 rels 0
+40b_n48_k1 1 phase2_int_lll same t=0.73s rhf=1.0046 med_log2z=81.7 rels 0
+40b_n48_k1 1 fplll_lll same t=0.01s rhf=1.0046 med_log2z=87.3 rels 0
+40b_n48_k1 1 fplll_bkz_10 same t=0.01s rhf=1.0046 med_log2z=62.3 rels 0
+40b_n48_k1 1 fplll_bkz_20 same t=0.01s rhf=1.0046 med_log2z=84.5 rels 0
+40b_n48_k1 1 fplll_bkz_30 same t=0.01s rhf=1.0046 med_log2z=90.0 rels 0
+40b_n48_k1 1 fplll_bkz_40 same t=0.01s rhf=1.0046 med_log2z=90.0 rels 0
+40b_n48_k2 0 phase2_float_lll same t=0.07s rhf=1.0754 med_log2z=60.6 rels 0
+40b_n48_k2 0 phase2_int_lll same t=0.62s rhf=1.0064 med_log2z=68.9 rels 0
+40b_n48_k2 0 fplll_lll same t=0.00s rhf=1.0064 med_log2z=69.7 rels 0
+40b_n48_k2 0 fplll_bkz_10 same t=0.01s rhf=1.0056 med_log2z=71.2 rels 0
+40b_n48_k2 0 fplll_bkz_20 same t=0.01s rhf=1.0055 med_log2z=59.5 rels 0
+40b_n48_k2 0 fplll_bkz_30 same t=0.01s rhf=1.0055 med_log2z=59.5 rels 0
+40b_n48_k2 0 fplll_bkz_40 same t=0.01s rhf=1.0055 med_log2z=59.5 rels 0
+40b_n48_k2 1 phase2_float_lll same t=0.07s rhf=1.0589 med_log2z=83.1 rels 0
+40b_n48_k2 1 phase2_int_lll same t=0.60s rhf=1.0034 med_log2z=82.3 rels 0
+40b_n48_k2 1 fplll_lll same t=0.00s rhf=1.0034 med_log2z=75.5 rels 0
+40b_n48_k2 1 fplll_bkz_10 same t=0.01s rhf=1.0034 med_log2z=65.6 rels 0
+40b_n48_k2 1 fplll_bkz_20 same t=0.01s rhf=1.0034 med_log2z=71.2 rels 0
+40b_n48_k2 1 fplll_bkz_30 same t=0.01s rhf=1.0034 med_log2z=71.2 rels 0
+40b_n48_k2 1 fplll_bkz_40 same t=0.01s rhf=1.0034 med_log2z=71.2 rels 0
+48b_n24_k0 0 phase2_float_lll same t=0.01s rhf=1.7069 med_log2z=1791159.4 rels 0
+48b_n24_k0 0 phase2_int_lll same t=0.14s rhf=1.0148 med_log2z=64.9 rels 0
+48b_n24_k0 0 fplll_lll same t=0.00s rhf=1.0148 med_log2z=64.9 rels 0
+48b_n24_k0 0 fplll_bkz_10 same t=0.00s rhf=1.0135 med_log2z=54.1 rels 0
+48b_n24_k0 0 fplll_bkz_20 same t=0.00s rhf=1.0135 med_log2z=54.1 rels 0
+48b_n24_k0 1 phase2_float_lll same t=0.01s rhf=1.7065 med_log2z=1843772.5 rels 0
+48b_n24_k0 1 phase2_int_lll same t=0.15s rhf=1.0136 med_log2z=60.3 rels 0
+48b_n24_k0 1 fplll_lll same t=0.00s rhf=1.0136 med_log2z=60.3 rels 0
+48b_n24_k0 1 fplll_bkz_10 same t=0.00s rhf=1.0119 med_log2z=55.5 rels 0
+48b_n24_k0 1 fplll_bkz_20 same t=0.00s rhf=1.0089 med_log2z=66.0 rels 0
+48b_n24_k1 0 phase2_float_lll same t=0.02s rhf=1.2746 med_log2z=594.8 rels 0
+48b_n24_k1 0 phase2_int_lll same t=0.17s rhf=1.0145 med_log2z=52.4 rels 0
+48b_n24_k1 0 fplll_lll same t=0.00s rhf=1.0145 med_log2z=52.4 rels 0
+48b_n24_k1 0 fplll_bkz_10 same t=0.00s rhf=1.0132 med_log2z=57.6 rels 0
+48b_n24_k1 0 fplll_bkz_20 same t=0.00s rhf=1.0116 med_log2z=54.9 rels 0
+48b_n24_k1 1 phase2_float_lll same t=0.02s rhf=1.1988 med_log2z=665.7 rels 0
+48b_n24_k1 1 phase2_int_lll same t=0.18s rhf=1.0129 med_log2z=64.5 rels 0
+48b_n24_k1 1 fplll_lll same t=0.00s rhf=1.0129 med_log2z=64.5 rels 0
+48b_n24_k1 1 fplll_bkz_10 same t=0.00s rhf=1.0129 med_log2z=62.0 rels 0
+48b_n24_k1 1 fplll_bkz_20 same t=0.00s rhf=1.0129 med_log2z=62.0 rels 0
+48b_n24_k2 0 phase2_float_lll same t=0.02s rhf=1.2674 med_log2z=625.9 rels 0
+48b_n24_k2 0 phase2_int_lll same t=0.29s rhf=1.0091 med_log2z=58.3 rels 0
+48b_n24_k2 0 fplll_lll same t=0.00s rhf=1.0091 med_log2z=58.3 rels 0
+48b_n24_k2 0 fplll_bkz_10 same t=0.00s rhf=1.0091 med_log2z=69.4 rels 0
+48b_n24_k2 0 fplll_bkz_20 same t=0.00s rhf=1.0091 med_log2z=71.7 rels 0
+48b_n24_k2 1 phase2_float_lll same t=0.02s rhf=1.2422 med_log2z=671.8 rels 0
+48b_n24_k2 1 phase2_int_lll same t=0.21s rhf=1.0121 med_log2z=62.5 rels 0
+48b_n24_k2 1 fplll_lll same t=0.00s rhf=1.0121 med_log2z=62.5 rels 0
+48b_n24_k2 1 fplll_bkz_10 same t=0.00s rhf=1.0121 med_log2z=68.6 rels 0
+48b_n24_k2 1 fplll_bkz_20 same t=0.00s rhf=1.0121 med_log2z=62.5 rels 0
+48b_n48_k0 0 phase2_float_lll same t=0.05s rhf=1.2114 med_log2z=12984.2 rels 0
+48b_n48_k0 0 phase2_int_lll same t=0.68s rhf=1.0096 med_log2z=76.0 rels 0
+48b_n48_k0 0 fplll_lll same t=0.01s rhf=1.0096 med_log2z=76.0 rels 0
+48b_n48_k0 0 fplll_bkz_10 same t=0.02s rhf=1.0068 med_log2z=82.9 rels 0
+48b_n48_k0 0 fplll_bkz_20 same t=0.01s rhf=1.0068 med_log2z=77.8 rels 0
+48b_n48_k0 0 fplll_bkz_30 same t=0.01s rhf=1.0068 med_log2z=82.9 rels 0
+48b_n48_k0 0 fplll_bkz_40 same t=0.02s rhf=1.0068 med_log2z=82.9 rels 0
+48b_n48_k0 1 phase2_float_lll same t=0.05s rhf=1.2027 med_log2z=9986.2 rels 0
+48b_n48_k0 1 phase2_int_lll same t=0.77s rhf=1.0083 med_log2z=81.7 rels 0
+48b_n48_k0 1 fplll_lll same t=0.01s rhf=1.0083 med_log2z=81.7 rels 0
+48b_n48_k0 1 fplll_bkz_10 same t=0.02s rhf=1.0064 med_log2z=57.9 rels 0
+48b_n48_k0 1 fplll_bkz_20 same t=0.01s rhf=1.0064 med_log2z=67.2 rels 0
+48b_n48_k0 1 fplll_bkz_30 same t=0.01s rhf=1.0064 med_log2z=68.1 rels 0
+48b_n48_k0 1 fplll_bkz_40 same t=0.02s rhf=1.0064 med_log2z=68.0 rels 0
+48b_n48_k1 0 phase2_float_lll same t=0.06s rhf=1.3102 med_log2z=4911132.7 rels 0
+48b_n48_k1 0 phase2_int_lll same t=1.10s rhf=1.0064 med_log2z=87.3 rels 0
+48b_n48_k1 0 fplll_lll same t=0.01s rhf=1.0074 med_log2z=75.8 rels 0
+48b_n48_k1 0 fplll_bkz_10 same t=0.01s rhf=1.0064 med_log2z=81.1 rels 0
+48b_n48_k1 0 fplll_bkz_20 same t=0.01s rhf=1.0064 med_log2z=86.1 rels 0
+48b_n48_k1 0 fplll_bkz_30 same t=0.01s rhf=1.0064 med_log2z=84.2 rels 0
+48b_n48_k1 0 fplll_bkz_40 same t=0.01s rhf=1.0064 med_log2z=74.8 rels 0
+48b_n48_k1 1 phase2_float_lll same t=0.06s rhf=1.3123 med_log2z=2754901.2 rels 0
+48b_n48_k1 1 phase2_int_lll same t=0.62s rhf=1.0087 med_log2z=67.3 rels 0
+48b_n48_k1 1 fplll_lll same t=0.01s rhf=1.0087 med_log2z=67.3 rels 0
+48b_n48_k1 1 fplll_bkz_10 same t=0.02s rhf=1.0082 med_log2z=76.9 rels 0
+48b_n48_k1 1 fplll_bkz_20 same t=0.02s rhf=1.0074 med_log2z=89.1 rels 0
+48b_n48_k1 1 fplll_bkz_30 same t=0.02s rhf=1.0074 med_log2z=99.1 rels 0
+48b_n48_k1 1 fplll_bkz_40 same t=0.02s rhf=1.0074 med_log2z=99.1 rels 0
+48b_n48_k2 0 phase2_float_lll same t=0.07s rhf=1.0817 med_log2z=214.2 rels 0
+48b_n48_k2 0 phase2_int_lll same t=0.88s rhf=1.0081 med_log2z=72.7 rels 0
+48b_n48_k2 0 fplll_lll same t=0.01s rhf=1.0081 med_log2z=76.9 rels 0
+48b_n48_k2 0 fplll_bkz_10 same t=0.02s rhf=1.0063 med_log2z=95.0 rels 0
+48b_n48_k2 0 fplll_bkz_20 same t=0.01s rhf=1.0063 med_log2z=86.3 rels 0
+48b_n48_k2 0 fplll_bkz_30 same t=0.02s rhf=1.0063 med_log2z=79.6 rels 0
+48b_n48_k2 0 fplll_bkz_40 same t=0.02s rhf=1.0063 med_log2z=79.6 rels 0
+48b_n48_k2 1 phase2_float_lll same t=0.07s rhf=1.0853 med_log2z=225.9 rels 0
+48b_n48_k2 1 phase2_int_lll same t=1.20s rhf=1.0095 med_log2z=98.6 rels 0
+48b_n48_k2 1 fplll_lll same t=0.01s rhf=1.0108 med_log2z=97.2 rels 0
+48b_n48_k2 1 fplll_bkz_10 same t=0.01s rhf=1.0071 med_log2z=94.6 rels 0
+48b_n48_k2 1 fplll_bkz_20 same t=0.01s rhf=1.0071 med_log2z=94.6 rels 0
+48b_n48_k2 1 fplll_bkz_30 same t=0.02s rhf=1.0071 med_log2z=94.6 rels 0
+48b_n48_k2 1 fplll_bkz_40 same t=0.02s rhf=1.0071 med_log2z=94.6 rels 0
+56b_n24_k0 0 phase2_float_lll DIFF t=0.01s   rels 0
+56b_n24_k0 0 phase2_int_lll same t=0.20s rhf=1.0111 med_log2z=82.2 rels 0
+56b_n24_k0 0 fplll_lll same t=0.01s rhf=1.0111 med_log2z=82.2 rels 0
+56b_n24_k0 0 fplll_bkz_10 same t=0.00s rhf=1.0111 med_log2z=98.3 rels 0
+56b_n24_k0 0 fplll_bkz_20 same t=0.00s rhf=1.0111 med_log2z=98.3 rels 0
+56b_n24_k0 1 phase2_float_lll DIFF t=0.01s   rels 0
+56b_n24_k0 1 phase2_int_lll same t=0.17s rhf=1.0148 med_log2z=74.7 rels 0
+56b_n24_k0 1 fplll_lll same t=0.00s rhf=1.0148 med_log2z=74.7 rels 0
+56b_n24_k0 1 fplll_bkz_10 same t=0.00s rhf=1.0132 med_log2z=80.6 rels 0
+56b_n24_k0 1 fplll_bkz_20 same t=0.00s rhf=1.0131 med_log2z=69.7 rels 0
+56b_n24_k1 0 phase2_float_lll DIFF t=0.02s   rels 0
+56b_n24_k1 0 phase2_int_lll same t=0.21s rhf=1.0172 med_log2z=81.3 rels 0
+56b_n24_k1 0 fplll_lll same t=0.00s rhf=1.0105 med_log2z=61.9 rels 0
+56b_n24_k1 0 fplll_bkz_10 same t=0.01s rhf=1.0105 med_log2z=77.4 rels 0
+56b_n24_k1 0 fplll_bkz_20 same t=0.01s rhf=1.0105 med_log2z=91.0 rels 0
+56b_n24_k1 1 phase2_float_lll DIFF t=0.02s   rels 0
+56b_n24_k1 1 phase2_int_lll same t=0.15s rhf=1.0139 med_log2z=74.2 rels 0
+56b_n24_k1 1 fplll_lll same t=0.00s rhf=1.0139 med_log2z=74.2 rels 0
+56b_n24_k1 1 fplll_bkz_10 same t=0.00s rhf=1.0125 med_log2z=78.2 rels 0
+56b_n24_k1 1 fplll_bkz_20 same t=0.01s rhf=1.0125 med_log2z=78.2 rels 0
+56b_n24_k2 0 phase2_float_lll DIFF t=0.01s   rels 0
+56b_n24_k2 0 phase2_int_lll same t=0.24s rhf=1.0120 med_log2z=77.5 rels 0
+56b_n24_k2 0 fplll_lll same t=0.00s rhf=1.0120 med_log2z=77.5 rels 0
+56b_n24_k2 0 fplll_bkz_10 same t=0.00s rhf=1.0112 med_log2z=85.1 rels 0
+56b_n24_k2 0 fplll_bkz_20 same t=0.00s rhf=1.0112 med_log2z=85.1 rels 0
+56b_n24_k2 1 phase2_float_lll DIFF t=0.01s   rels 0
+56b_n24_k2 1 phase2_int_lll same t=0.23s rhf=1.0153 med_log2z=81.6 rels 0
+56b_n24_k2 1 fplll_lll same t=0.00s rhf=1.0153 med_log2z=81.6 rels 0
+56b_n24_k2 1 fplll_bkz_10 same t=0.00s rhf=1.0126 med_log2z=64.1 rels 0
+56b_n24_k2 1 fplll_bkz_20 same t=0.00s rhf=1.0126 med_log2z=73.2 rels 0
+56b_n48_k0 0 phase2_float_lll DIFF t=0.06s   rels 0
+56b_n48_k0 0 phase2_int_lll same t=0.96s rhf=1.0111 med_log2z=93.4 rels 0
+56b_n48_k0 0 fplll_lll same t=0.01s rhf=1.0111 med_log2z=93.4 rels 0
+56b_n48_k0 0 fplll_bkz_10 same t=0.02s rhf=1.0089 med_log2z=96.7 rels 0
+56b_n48_k0 0 fplll_bkz_20 same t=0.02s rhf=1.0089 med_log2z=91.5 rels 0
+56b_n48_k0 0 fplll_bkz_30 same t=0.03s rhf=1.0089 med_log2z=108.4 rels 0
+56b_n48_k0 0 fplll_bkz_40 same t=0.05s rhf=1.0089 med_log2z=99.9 rels 0
+56b_n48_k0 1 phase2_float_lll DIFF t=0.05s   rels 0
+56b_n48_k0 1 phase2_int_lll same t=0.91s rhf=1.0123 med_log2z=105.7 rels 0
+56b_n48_k0 1 fplll_lll same t=0.01s rhf=1.0111 med_log2z=90.8 rels 0
+56b_n48_k0 1 fplll_bkz_10 same t=0.02s rhf=1.0097 med_log2z=94.0 rels 0
+56b_n48_k0 1 fplll_bkz_20 same t=0.02s rhf=1.0084 med_log2z=79.9 rels 0
+56b_n48_k0 1 fplll_bkz_30 same t=0.03s rhf=1.0090 med_log2z=103.7 rels 0
+56b_n48_k0 1 fplll_bkz_40 same t=0.04s rhf=1.0084 med_log2z=109.7 rels 0
+56b_n48_k1 0 phase2_float_lll DIFF t=0.05s   rels 0
+56b_n48_k1 0 phase2_int_lll same t=1.22s rhf=1.0121 med_log2z=101.4 rels 0
+56b_n48_k1 0 fplll_lll same t=0.02s rhf=1.0121 med_log2z=101.4 rels 0
+56b_n48_k1 0 fplll_bkz_10 same t=0.03s rhf=1.0097 med_log2z=125.4 rels 0
+56b_n48_k1 0 fplll_bkz_20 same t=0.02s rhf=1.0100 med_log2z=133.6 rels 0
+56b_n48_k1 0 fplll_bkz_30 same t=0.04s rhf=1.0085 med_log2z=115.6 rels 0
+56b_n48_k1 0 fplll_bkz_40 same t=0.10s rhf=1.0085 med_log2z=115.6 rels 0
+56b_n48_k1 1 phase2_float_lll DIFF t=0.05s   rels 0
+56b_n48_k1 1 phase2_int_lll same t=0.85s rhf=1.0089 med_log2z=111.9 rels 0
+56b_n48_k1 1 fplll_lll same t=0.01s rhf=1.0089 med_log2z=111.9 rels 0
+56b_n48_k1 1 fplll_bkz_10 same t=0.02s rhf=1.0087 med_log2z=104.0 rels 0
+56b_n48_k1 1 fplll_bkz_20 same t=0.02s rhf=1.0087 med_log2z=106.8 rels 0
+56b_n48_k1 1 fplll_bkz_30 same t=0.02s rhf=1.0087 med_log2z=106.8 rels 0
+56b_n48_k1 1 fplll_bkz_40 same t=0.03s rhf=1.0087 med_log2z=106.8 rels 0
+56b_n48_k2 0 phase2_float_lll DIFF t=0.05s   rels 0
+56b_n48_k2 0 phase2_int_lll same t=1.26s rhf=1.0139 med_log2z=100.9 rels 0
+56b_n48_k2 0 fplll_lll same t=0.01s rhf=1.0139 med_log2z=100.9 rels 0
+56b_n48_k2 0 fplll_bkz_10 same t=0.02s rhf=1.0087 med_log2z=109.7 rels 0
+56b_n48_k2 0 fplll_bkz_20 same t=0.02s rhf=1.0087 med_log2z=98.9 rels 0
+56b_n48_k2 0 fplll_bkz_30 same t=0.04s rhf=1.0087 med_log2z=125.5 rels 0
+56b_n48_k2 0 fplll_bkz_40 same t=0.05s rhf=1.0087 med_log2z=125.5 rels 0
+56b_n48_k2 1 phase2_float_lll DIFF t=0.08s   rels 0
+56b_n48_k2 1 phase2_int_lll same t=0.98s rhf=1.0114 med_log2z=107.4 rels 0
+56b_n48_k2 1 fplll_lll same t=0.01s rhf=1.0114 med_log2z=107.4 rels 0
+56b_n48_k2 1 fplll_bkz_10 same t=0.02s rhf=1.0090 med_log2z=99.3 rels 0
+56b_n48_k2 1 fplll_bkz_20 same t=0.02s rhf=1.0089 med_log2z=100.3 rels 0
+56b_n48_k2 1 fplll_bkz_30 same t=0.03s rhf=1.0090 med_log2z=106.0 rels 0
+56b_n48_k2 1 fplll_bkz_40 same t=0.06s rhf=1.0089 med_log2z=99.2 rels 0
+64b_n24_k0 0 phase2_float_lll DIFF t=0.02s   rels 0
+64b_n24_k0 0 phase2_int_lll same t=0.18s rhf=1.0109 med_log2z=71.2 rels 0
+64b_n24_k0 0 fplll_lll same t=0.00s rhf=1.0109 med_log2z=71.2 rels 0
+64b_n24_k0 0 fplll_bkz_10 same t=0.00s rhf=1.0109 med_log2z=79.0 rels 0
+64b_n24_k0 0 fplll_bkz_20 same t=0.00s rhf=1.0109 med_log2z=95.4 rels 0
+64b_n24_k0 1 phase2_float_lll DIFF t=0.02s   rels 0
+64b_n24_k0 1 phase2_int_lll same t=0.25s rhf=1.0083 med_log2z=97.8 rels 0
+64b_n24_k0 1 fplll_lll same t=0.00s rhf=1.0083 med_log2z=97.8 rels 0
+64b_n24_k0 1 fplll_bkz_10 same t=0.00s rhf=1.0083 med_log2z=104.6 rels 0
+64b_n24_k0 1 fplll_bkz_20 same t=0.00s rhf=1.0083 med_log2z=83.2 rels 0
+64b_n24_k1 0 phase2_float_lll DIFF t=0.01s   rels 0
+64b_n24_k1 0 phase2_int_lll same t=0.22s rhf=1.0092 med_log2z=91.9 rels 0
+64b_n24_k1 0 fplll_lll same t=0.00s rhf=1.0092 med_log2z=91.9 rels 0
+64b_n24_k1 0 fplll_bkz_10 same t=0.00s rhf=1.0092 med_log2z=90.3 rels 0
+64b_n24_k1 0 fplll_bkz_20 same t=0.00s rhf=1.0092 med_log2z=90.3 rels 0
+64b_n24_k1 1 phase2_float_lll DIFF t=0.01s   rels 0
+64b_n24_k1 1 phase2_int_lll same t=0.22s rhf=1.0132 med_log2z=105.0 rels 0
+64b_n24_k1 1 fplll_lll same t=0.00s rhf=1.0132 med_log2z=105.0 rels 0
+64b_n24_k1 1 fplll_bkz_10 same t=0.00s rhf=1.0084 med_log2z=85.8 rels 0
+64b_n24_k1 1 fplll_bkz_20 same t=0.00s rhf=1.0084 med_log2z=99.8 rels 0
+64b_n24_k2 0 phase2_float_lll DIFF t=0.03s   rels 0
+64b_n24_k2 0 phase2_int_lll same t=0.19s rhf=1.0107 med_log2z=84.7 rels 0
+64b_n24_k2 0 fplll_lll same t=0.00s rhf=1.0107 med_log2z=84.7 rels 0
+64b_n24_k2 0 fplll_bkz_10 same t=0.00s rhf=1.0107 med_log2z=98.0 rels 0
+64b_n24_k2 0 fplll_bkz_20 same t=0.00s rhf=1.0107 med_log2z=78.9 rels 0
+64b_n24_k2 1 phase2_float_lll DIFF t=0.02s   rels 0
+64b_n24_k2 1 phase2_int_lll same t=0.19s rhf=1.0198 med_log2z=90.7 rels 0
+64b_n24_k2 1 fplll_lll same t=0.00s rhf=1.0198 med_log2z=90.7 rels 0
+64b_n24_k2 1 fplll_bkz_10 same t=0.00s rhf=1.0108 med_log2z=80.7 rels 0
+64b_n24_k2 1 fplll_bkz_20 same t=0.00s rhf=1.0108 med_log2z=80.7 rels 0
+64b_n48_k0 0 phase2_float_lll DIFF t=0.05s   rels 0
+64b_n48_k0 0 phase2_int_lll same t=0.97s rhf=1.0095 med_log2z=127.7 rels 0
+64b_n48_k0 0 fplll_lll same t=0.01s rhf=1.0095 med_log2z=127.7 rels 0
+64b_n48_k0 0 fplll_bkz_10 same t=0.02s rhf=1.0095 med_log2z=109.1 rels 0
+64b_n48_k0 0 fplll_bkz_20 same t=0.02s rhf=1.0095 med_log2z=109.9 rels 0
+64b_n48_k0 0 fplll_bkz_30 same t=0.04s rhf=1.0095 med_log2z=119.3 rels 0
+64b_n48_k0 0 fplll_bkz_40 same t=0.13s rhf=1.0095 med_log2z=91.5 rels 0
+64b_n48_k0 1 phase2_float_lll DIFF t=0.05s   rels 0
+64b_n48_k0 1 phase2_int_lll same t=1.27s rhf=1.0131 med_log2z=124.8 rels 0
+64b_n48_k0 1 fplll_lll same t=0.02s rhf=1.0131 med_log2z=119.8 rels 0
+64b_n48_k0 1 fplll_bkz_10 same t=0.03s rhf=1.0104 med_log2z=108.7 rels 0
+64b_n48_k0 1 fplll_bkz_20 same t=0.03s rhf=1.0104 med_log2z=118.9 rels 0
+64b_n48_k0 1 fplll_bkz_30 same t=0.04s rhf=1.0098 med_log2z=100.5 rels 0
+64b_n48_k0 1 fplll_bkz_40 same t=0.16s rhf=1.0098 med_log2z=130.8 rels 0
+64b_n48_k1 0 phase2_float_lll DIFF t=0.08s   rels 0
+64b_n48_k1 0 phase2_int_lll same t=1.43s rhf=1.0101 med_log2z=117.0 rels 0
+64b_n48_k1 0 fplll_lll same t=0.02s rhf=1.0101 med_log2z=117.0 rels 0
+64b_n48_k1 0 fplll_bkz_10 same t=0.02s rhf=1.0080 med_log2z=140.3 rels 0
+64b_n48_k1 0 fplll_bkz_20 same t=0.03s rhf=1.0080 med_log2z=114.7 rels 0
+64b_n48_k1 0 fplll_bkz_30 same t=0.03s rhf=1.0080 med_log2z=120.8 rels 0
+64b_n48_k1 0 fplll_bkz_40 same t=0.06s rhf=1.0080 med_log2z=120.7 rels 0
+64b_n48_k1 1 phase2_float_lll DIFF t=0.08s   rels 0
+64b_n48_k1 1 phase2_int_lll same t=1.03s rhf=1.0148 med_log2z=128.8 rels 0
+64b_n48_k1 1 fplll_lll same t=0.01s rhf=1.0148 med_log2z=128.8 rels 0
+64b_n48_k1 1 fplll_bkz_10 same t=0.03s rhf=1.0111 med_log2z=121.6 rels 0
+64b_n48_k1 1 fplll_bkz_20 same t=0.03s rhf=1.0099 med_log2z=123.3 rels 0
+64b_n48_k1 1 fplll_bkz_30 same t=0.05s rhf=1.0099 med_log2z=115.6 rels 0
+64b_n48_k1 1 fplll_bkz_40 same t=0.40s rhf=1.0099 med_log2z=126.6 rels 0
+64b_n48_k2 0 phase2_float_lll DIFF t=0.08s   rels 0
+64b_n48_k2 0 phase2_int_lll same t=0.95s rhf=1.0143 med_log2z=99.0 rels 0
+64b_n48_k2 0 fplll_lll same t=0.01s rhf=1.0135 med_log2z=100.1 rels 0
+64b_n48_k2 0 fplll_bkz_10 same t=0.03s rhf=1.0109 med_log2z=92.8 rels 0
+64b_n48_k2 0 fplll_bkz_20 same t=0.02s rhf=1.0095 med_log2z=95.1 rels 0
+64b_n48_k2 0 fplll_bkz_30 same t=0.04s rhf=1.0095 med_log2z=98.3 rels 0
+64b_n48_k2 0 fplll_bkz_40 same t=0.11s rhf=1.0095 med_log2z=101.6 rels 0
+64b_n48_k2 1 phase2_float_lll DIFF t=0.07s   rels 0
+64b_n48_k2 1 phase2_int_lll same t=1.22s rhf=1.0118 med_log2z=110.5 rels 0
+64b_n48_k2 1 fplll_lll same t=0.02s rhf=1.0118 med_log2z=112.0 rels 0
+64b_n48_k2 1 fplll_bkz_10 same t=0.03s rhf=1.0088 med_log2z=117.0 rels 0
+64b_n48_k2 1 fplll_bkz_20 same t=0.02s rhf=1.0088 med_log2z=102.1 rels 0
+64b_n48_k2 1 fplll_bkz_30 same t=0.05s rhf=1.0088 med_log2z=125.5 rels 0
+64b_n48_k2 1 fplll_bkz_40 same t=0.14s rhf=1.0088 med_log2z=125.5 rels 0
+80b_n24_k0 0 phase2_float_lll DIFF t=0.02s   rels 0
+80b_n24_k0 0 phase2_int_lll same t=0.30s rhf=1.0119 med_log2z=163.9 rels 0
+80b_n24_k0 0 fplll_lll same t=0.00s rhf=1.0127 med_log2z=267.2 rels 0
+80b_n24_k0 0 fplll_bkz_10 same t=0.00s rhf=1.0077 med_log2z=155.8 rels 0
+80b_n24_k0 0 fplll_bkz_20 same t=0.00s rhf=1.0077 med_log2z=155.8 rels 0
+80b_n24_k0 1 phase2_float_lll DIFF t=0.02s   rels 0
+80b_n24_k0 1 phase2_int_lll same t=0.32s rhf=1.0155 med_log2z=143.5 rels 0
+80b_n24_k0 1 fplll_lll same t=0.00s rhf=1.0155 med_log2z=105.7 rels 0
+80b_n24_k0 1 fplll_bkz_10 same t=0.00s rhf=1.0101 med_log2z=144.6 rels 0
+80b_n24_k0 1 fplll_bkz_20 same t=0.01s rhf=1.0101 med_log2z=162.3 rels 0
+80b_n24_k1 0 phase2_float_lll DIFF t=0.01s   rels 0
+80b_n24_k1 0 phase2_int_lll same t=0.25s rhf=1.0082 med_log2z=196.8 rels 0
+80b_n24_k1 0 fplll_lll same t=0.00s rhf=1.0082 med_log2z=196.8 rels 0
+80b_n24_k1 0 fplll_bkz_10 same t=0.00s rhf=1.0082 med_log2z=176.8 rels 0
+80b_n24_k1 0 fplll_bkz_20 same t=0.00s rhf=1.0082 med_log2z=176.8 rels 0
+80b_n24_k1 1 phase2_float_lll DIFF t=0.01s   rels 0
+80b_n24_k1 1 phase2_int_lll same t=0.23s rhf=1.0114 med_log2z=151.5 rels 0
+80b_n24_k1 1 fplll_lll same t=0.00s rhf=1.0114 med_log2z=151.5 rels 0
+80b_n24_k1 1 fplll_bkz_10 same t=0.00s rhf=1.0114 med_log2z=131.5 rels 0
+80b_n24_k1 1 fplll_bkz_20 same t=0.00s rhf=1.0114 med_log2z=131.5 rels 0
+80b_n24_k2 0 phase2_float_lll DIFF t=0.02s   rels 0
+80b_n24_k2 0 phase2_int_lll same t=0.29s rhf=1.0079 med_log2z=193.2 rels 0
+80b_n24_k2 0 fplll_lll same t=0.00s rhf=1.0079 med_log2z=193.2 rels 0
+80b_n24_k2 0 fplll_bkz_10 same t=0.00s rhf=1.0079 med_log2z=154.3 rels 0
+80b_n24_k2 0 fplll_bkz_20 same t=0.00s rhf=1.0079 med_log2z=138.6 rels 0
+80b_n24_k2 1 phase2_float_lll DIFF t=0.02s   rels 0
+80b_n24_k2 1 phase2_int_lll same t=0.24s rhf=1.0178 med_log2z=226.0 rels 0
+80b_n24_k2 1 fplll_lll same t=0.00s rhf=1.0178 med_log2z=226.0 rels 0
+80b_n24_k2 1 fplll_bkz_10 same t=0.00s rhf=1.0147 med_log2z=177.5 rels 0
+80b_n24_k2 1 fplll_bkz_20 same t=0.00s rhf=1.0147 med_log2z=147.0 rels 0
+80b_n48_k0 0 phase2_float_lll DIFF t=0.05s   rels 0
+80b_n48_k0 0 phase2_int_lll same t=1.52s rhf=1.0185 med_log2z=179.5 rels 0
+80b_n48_k0 0 fplll_lll same t=0.02s rhf=1.0173 med_log2z=187.3 rels 0
+80b_n48_k0 0 fplll_bkz_10 same t=0.04s rhf=1.0123 med_log2z=157.6 rels 0
+80b_n48_k0 0 fplll_bkz_20 same t=0.05s rhf=1.0122 med_log2z=178.0 rels 0
+80b_n48_k0 0 fplll_bkz_30 same t=0.13s rhf=1.0104 med_log2z=164.9 rels 0
+80b_n48_k0 0 fplll_bkz_40 same t=1.39s rhf=1.0104 med_log2z=147.3 rels 0
+80b_n48_k0 1 phase2_float_lll DIFF t=0.06s   rels 0
+80b_n48_k0 1 phase2_int_lll same t=1.37s rhf=1.0157 med_log2z=148.5 rels 0
+80b_n48_k0 1 fplll_lll same t=0.02s rhf=1.0146 med_log2z=190.7 rels 0
+80b_n48_k0 1 fplll_bkz_10 same t=0.03s rhf=1.0128 med_log2z=153.7 rels 0
+80b_n48_k0 1 fplll_bkz_20 same t=0.04s rhf=1.0119 med_log2z=160.9 rels 0
+80b_n48_k0 1 fplll_bkz_30 same t=0.07s rhf=1.0119 med_log2z=186.4 rels 0
+80b_n48_k0 1 fplll_bkz_40 same t=1.78s rhf=1.0119 med_log2z=146.8 rels 0
+80b_n48_k1 0 phase2_float_lll DIFF t=0.05s   rels 0
+80b_n48_k1 0 phase2_int_lll same t=1.49s rhf=1.0130 med_log2z=174.6 rels 0
+80b_n48_k1 0 fplll_lll same t=0.02s rhf=1.0173 med_log2z=201.2 rels 0
+80b_n48_k1 0 fplll_bkz_10 same t=0.03s rhf=1.0100 med_log2z=160.2 rels 0
+80b_n48_k1 0 fplll_bkz_20 same t=0.04s rhf=1.0100 med_log2z=162.5 rels 0
+80b_n48_k1 0 fplll_bkz_30 same t=0.11s rhf=1.0100 med_log2z=172.5 rels 0
+80b_n48_k1 0 fplll_bkz_40 same t=1.12s rhf=1.0100 med_log2z=148.2 rels 0
+80b_n48_k1 1 phase2_float_lll DIFF t=0.05s   rels 0
+80b_n48_k1 1 phase2_int_lll same t=1.66s rhf=1.0157 med_log2z=186.6 rels 0
+80b_n48_k1 1 fplll_lll same t=0.02s rhf=1.0165 med_log2z=158.6 rels 0
+80b_n48_k1 1 fplll_bkz_10 same t=0.04s rhf=1.0119 med_log2z=158.4 rels 0
+80b_n48_k1 1 fplll_bkz_20 same t=0.05s rhf=1.0113 med_log2z=148.2 rels 0
+80b_n48_k1 1 fplll_bkz_30 same t=0.11s rhf=1.0119 med_log2z=160.4 rels 0
+80b_n48_k1 1 fplll_bkz_40 same t=2.01s rhf=1.0113 med_log2z=149.0 rels 0
+80b_n48_k2 0 phase2_float_lll DIFF t=0.05s   rels 0
+80b_n48_k2 0 phase2_int_lll same t=1.37s rhf=1.0139 med_log2z=170.3 rels 0
+80b_n48_k2 0 fplll_lll same t=0.02s rhf=1.0157 med_log2z=186.0 rels 0
+80b_n48_k2 0 fplll_bkz_10 same t=0.03s rhf=1.0115 med_log2z=145.7 rels 0
+80b_n48_k2 0 fplll_bkz_20 same t=0.04s rhf=1.0115 med_log2z=177.7 rels 0
+80b_n48_k2 0 fplll_bkz_30 same t=0.07s rhf=1.0125 med_log2z=157.6 rels 0
+80b_n48_k2 0 fplll_bkz_40 same t=1.89s rhf=1.0115 med_log2z=155.4 rels 0
+80b_n48_k2 1 phase2_float_lll DIFF t=0.06s   rels 0
+80b_n48_k2 1 phase2_int_lll same t=1.61s rhf=1.0146 med_log2z=168.9 rels 0
+80b_n48_k2 1 fplll_lll same t=0.03s rhf=1.0187 med_log2z=167.9 rels 0
+80b_n48_k2 1 fplll_bkz_10 same t=0.04s rhf=1.0136 med_log2z=180.5 rels 0
+80b_n48_k2 1 fplll_bkz_20 same t=0.04s rhf=1.0118 med_log2z=175.0 rels 0
+80b_n48_k2 1 fplll_bkz_30 same t=0.11s rhf=1.0118 med_log2z=183.7 rels 0
+80b_n48_k2 1 fplll_bkz_40 same t=1.98s rhf=1.0118 med_log2z=172.7 rels 0
+96b_n24_k0 0 phase2_float_lll DIFF t=0.01s   rels 0
+96b_n24_k0 0 phase2_int_lll same t=0.35s rhf=1.0092 med_log2z=203.3 rels 0
+96b_n24_k0 0 fplll_lll same t=0.00s rhf=1.0092 med_log2z=203.3 rels 0
+96b_n24_k0 0 fplll_bkz_10 same t=0.00s rhf=1.0092 med_log2z=235.8 rels 0
+96b_n24_k0 0 fplll_bkz_20 same t=0.00s rhf=1.0092 med_log2z=235.8 rels 0
+96b_n24_k0 1 phase2_float_lll DIFF t=0.02s   rels 0
+96b_n24_k0 1 phase2_int_lll same t=0.36s rhf=1.0111 med_log2z=93.5 rels 0
+96b_n24_k0 1 fplll_lll same t=0.00s rhf=1.0111 med_log2z=93.5 rels 0
+96b_n24_k0 1 fplll_bkz_10 same t=0.01s rhf=1.0111 med_log2z=93.5 rels 0
+96b_n24_k0 1 fplll_bkz_20 same t=0.01s rhf=1.0111 med_log2z=93.5 rels 0
+96b_n24_k1 0 phase2_float_lll DIFF t=0.02s   rels 0
+96b_n24_k1 0 phase2_int_lll same t=0.32s rhf=1.0144 med_log2z=228.9 rels 0
+96b_n24_k1 0 fplll_lll same t=0.00s rhf=1.0144 med_log2z=228.9 rels 0
+96b_n24_k1 0 fplll_bkz_10 same t=0.00s rhf=1.0138 med_log2z=266.0 rels 0
+96b_n24_k1 0 fplll_bkz_20 same t=0.01s rhf=1.0138 med_log2z=266.9 rels 0
+96b_n24_k1 1 phase2_float_lll DIFF t=0.01s   rels 0
+96b_n24_k1 1 phase2_int_lll same t=0.37s rhf=1.0129 med_log2z=191.1 rels 0
+96b_n24_k1 1 fplll_lll same t=0.01s rhf=1.0147 med_log2z=178.5 rels 0
+96b_n24_k1 1 fplll_bkz_10 same t=0.01s rhf=1.0129 med_log2z=250.0 rels 0
+96b_n24_k1 1 fplll_bkz_20 same t=0.01s rhf=1.0129 med_log2z=195.7 rels 0
+96b_n24_k2 0 phase2_float_lll DIFF t=0.01s   rels 0
+96b_n24_k2 0 phase2_int_lll same t=0.37s rhf=1.0130 med_log2z=338.3 rels 0
+96b_n24_k2 0 fplll_lll same t=0.00s rhf=1.0176 med_log2z=301.5 rels 0
+96b_n24_k2 0 fplll_bkz_10 same t=0.01s rhf=1.0130 med_log2z=322.4 rels 0
+96b_n24_k2 0 fplll_bkz_20 same t=0.01s rhf=1.0130 med_log2z=293.4 rels 0
+96b_n24_k2 1 phase2_float_lll DIFF t=0.01s   rels 0
+96b_n24_k2 1 phase2_int_lll same t=0.32s rhf=1.0149 med_log2z=305.0 rels 0
+96b_n24_k2 1 fplll_lll same t=0.00s rhf=1.0149 med_log2z=305.0 rels 0
+96b_n24_k2 1 fplll_bkz_10 same t=0.01s rhf=1.0112 med_log2z=195.7 rels 0
+96b_n24_k2 1 fplll_bkz_20 same t=0.01s rhf=1.0112 med_log2z=346.1 rels 0
+96b_n48_k0 0 phase2_float_lll DIFF t=0.06s   rels 0
+96b_n48_k0 0 phase2_int_lll same t=2.37s rhf=1.0137 med_log2z=214.4 rels 0
+96b_n48_k0 0 fplll_lll same t=0.02s rhf=1.0137 med_log2z=250.4 rels 0
+96b_n48_k0 0 fplll_bkz_10 same t=0.04s rhf=1.0105 med_log2z=234.7 rels 0
+96b_n48_k0 0 fplll_bkz_20 same t=0.05s rhf=1.0105 med_log2z=192.7 rels 0
+96b_n48_k0 0 fplll_bkz_30 same t=0.13s rhf=1.0121 med_log2z=203.7 rels 0
+96b_n48_k0 0 fplll_bkz_40 same t=4.15s rhf=1.0105 med_log2z=185.4 rels 0
+96b_n48_k0 1 phase2_float_lll DIFF t=0.09s   rels 0
+96b_n48_k0 1 phase2_int_lll same t=1.73s rhf=1.0153 med_log2z=217.2 rels 0
+96b_n48_k0 1 fplll_lll same t=0.02s rhf=1.0219 med_log2z=237.0 rels 0
+96b_n48_k0 1 fplll_bkz_10 same t=0.04s rhf=1.0150 med_log2z=217.3 rels 0
+96b_n48_k0 1 fplll_bkz_20 same t=0.04s rhf=1.0127 med_log2z=175.2 rels 0
+96b_n48_k0 1 fplll_bkz_30 same t=0.16s rhf=1.0119 med_log2z=197.3 rels 0
+96b_n48_k0 1 fplll_bkz_40 same t=5.56s rhf=1.0119 med_log2z=206.0 rels 0
+96b_n48_k1 0 phase2_float_lll DIFF t=0.07s   rels 0
+96b_n48_k1 0 phase2_int_lll same t=1.85s rhf=1.0164 med_log2z=242.2 rels 0
+96b_n48_k1 0 fplll_lll same t=0.02s rhf=1.0191 med_log2z=238.7 rels 0
+96b_n48_k1 0 fplll_bkz_10 same t=0.04s rhf=1.0134 med_log2z=245.7 rels 0
+96b_n48_k1 0 fplll_bkz_20 same t=0.06s rhf=1.0133 med_log2z=204.7 rels 0
+96b_n48_k1 0 fplll_bkz_30 same t=0.16s rhf=1.0122 med_log2z=211.1 rels 0
+96b_n48_k1 0 fplll_bkz_40 same t=3.93s rhf=1.0122 med_log2z=213.7 rels 0
+96b_n48_k1 1 phase2_float_lll DIFF t=0.07s   rels 0
+96b_n48_k1 1 phase2_int_lll same t=1.65s rhf=1.0179 med_log2z=294.8 rels 0
+96b_n48_k1 1 fplll_lll same t=0.03s rhf=1.0174 med_log2z=203.5 rels 0
+96b_n48_k1 1 fplll_bkz_10 same t=0.05s rhf=1.0133 med_log2z=216.7 rels 0
+96b_n48_k1 1 fplll_bkz_20 same t=0.12s rhf=1.0113 med_log2z=191.1 rels 0
+96b_n48_k1 1 fplll_bkz_30 same t=0.27s rhf=1.0113 med_log2z=204.1 rels 0
+96b_n48_k1 1 fplll_bkz_40 same t=4.15s rhf=1.0113 med_log2z=169.6 rels 0
+96b_n48_k2 0 phase2_float_lll DIFF t=0.07s   rels 0
+96b_n48_k2 0 phase2_int_lll same t=1.74s rhf=1.0150 med_log2z=177.9 rels 0
+96b_n48_k2 0 fplll_lll same t=0.02s rhf=1.0150 med_log2z=177.9 rels 0
+96b_n48_k2 0 fplll_bkz_10 same t=0.03s rhf=1.0141 med_log2z=223.9 rels 0
+96b_n48_k2 0 fplll_bkz_20 same t=0.05s rhf=1.0104 med_log2z=180.5 rels 0
+96b_n48_k2 0 fplll_bkz_30 same t=0.14s rhf=1.0104 med_log2z=178.5 rels 0
+96b_n48_k2 0 fplll_bkz_40 same t=2.20s rhf=1.0104 med_log2z=180.3 rels 0
+96b_n48_k2 1 phase2_float_lll DIFF t=0.05s   rels 0
+96b_n48_k2 1 phase2_int_lll same t=2.03s rhf=1.0212 med_log2z=227.5 rels 0
+96b_n48_k2 1 fplll_lll same t=0.02s rhf=1.0178 med_log2z=228.7 rels 0
+96b_n48_k2 1 fplll_bkz_10 same t=0.06s rhf=1.0152 med_log2z=248.1 rels 0
+96b_n48_k2 1 fplll_bkz_20 same t=0.05s rhf=1.0112 med_log2z=208.3 rels 0
+96b_n48_k2 1 fplll_bkz_30 same t=0.22s rhf=1.0112 med_log2z=218.4 rels 0
+96b_n48_k2 1 fplll_bkz_40 same t=5.87s rhf=1.0112 med_log2z=238.7 rels 0
+128b_n24_k0 0 phase2_float_lll DIFF t=0.02s   rels 0
+128b_n24_k0 0 phase2_int_lll same t=0.54s rhf=1.0074 med_log2z=944.2 rels 0
+128b_n24_k0 0 fplll_lll same t=0.01s rhf=1.0074 med_log2z=944.2 rels 0
+128b_n24_k0 0 fplll_bkz_10 same t=0.01s rhf=1.0074 med_log2z=883.4 rels 0
+128b_n24_k0 0 fplll_bkz_20 same t=0.01s rhf=1.0074 med_log2z=756.3 rels 0
+128b_n24_k0 1 phase2_float_lll DIFF t=0.02s   rels 0
+128b_n24_k0 1 phase2_int_lll same t=0.50s rhf=1.0192 med_log2z=1125.4 rels 0
+128b_n24_k0 1 fplll_lll same t=0.01s rhf=1.0192 med_log2z=1125.4 rels 0
+128b_n24_k0 1 fplll_bkz_10 same t=0.01s rhf=1.0117 med_log2z=659.2 rels 0
+128b_n24_k0 1 fplll_bkz_20 same t=0.01s rhf=1.0117 med_log2z=662.5 rels 0
+128b_n24_k1 0 phase2_float_lll DIFF t=0.02s   rels 0
+128b_n24_k1 0 phase2_int_lll same t=0.50s rhf=1.0152 med_log2z=987.4 rels 0
+128b_n24_k1 0 fplll_lll same t=0.00s rhf=1.0152 med_log2z=547.1 rels 0
+128b_n24_k1 0 fplll_bkz_10 same t=0.01s rhf=1.0152 med_log2z=803.2 rels 0
+128b_n24_k1 0 fplll_bkz_20 same t=0.01s rhf=1.0138 med_log2z=571.5 rels 0
+128b_n24_k1 1 phase2_float_lll DIFF t=0.02s   rels 0
+128b_n24_k1 1 phase2_int_lll same t=0.59s rhf=1.0195 med_log2z=612.8 rels 0
+128b_n24_k1 1 fplll_lll same t=0.00s rhf=1.0195 med_log2z=612.8 rels 0
+128b_n24_k1 1 fplll_bkz_10 same t=0.01s rhf=1.0133 med_log2z=806.2 rels 0
+128b_n24_k1 1 fplll_bkz_20 same t=0.01s rhf=1.0133 med_log2z=533.3 rels 0
+128b_n24_k2 0 phase2_float_lll DIFF t=0.01s   rels 0
+128b_n24_k2 0 phase2_int_lll same t=0.50s rhf=1.0137 med_log2z=645.2 rels 0
+128b_n24_k2 0 fplll_lll same t=0.00s rhf=1.0137 med_log2z=645.2 rels 0
+128b_n24_k2 0 fplll_bkz_10 same t=0.01s rhf=1.0137 med_log2z=683.5 rels 0
+128b_n24_k2 0 fplll_bkz_20 same t=0.01s rhf=1.0134 med_log2z=1152.5 rels 0
+128b_n24_k2 1 phase2_float_lll DIFF t=0.01s   rels 0
+128b_n24_k2 1 phase2_int_lll same t=0.49s rhf=1.0125 med_log2z=1041.8 rels 0
+128b_n24_k2 1 fplll_lll same t=0.00s rhf=1.0125 med_log2z=1041.8 rels 0
+128b_n24_k2 1 fplll_bkz_10 same t=0.01s rhf=1.0122 med_log2z=732.1 rels 0
+128b_n24_k2 1 fplll_bkz_20 same t=0.01s rhf=1.0122 med_log2z=635.6 rels 0
+128b_n48_k0 0 phase2_float_lll DIFF t=0.05s   rels 0
+128b_n48_k0 0 phase2_int_lll same t=4.42s rhf=1.0175 med_log2z=371.0 rels 0
+128b_n48_k0 0 fplll_lll same t=0.03s rhf=1.0164 med_log2z=386.5 rels 0
+128b_n48_k0 0 fplll_bkz_10 same t=0.05s rhf=1.0144 med_log2z=361.4 rels 0
+128b_n48_k0 0 fplll_bkz_20 same t=0.12s rhf=1.0134 med_log2z=375.7 rels 0
+128b_n48_k0 0 fplll_bkz_30 same t=0.35s rhf=1.0115 med_log2z=326.2 rels 0
+128b_n48_k0 0 fplll_bkz_40 same t=5.85s rhf=1.0115 med_log2z=349.8 rels 0
+128b_n48_k0 1 phase2_float_lll DIFF t=0.09s   rels 0
+128b_n48_k0 1 phase2_int_lll same t=5.06s rhf=1.0158 med_log2z=399.9 rels 0
+128b_n48_k0 1 fplll_lll same t=0.05s rhf=1.0176 med_log2z=425.8 rels 0
+128b_n48_k0 1 fplll_bkz_10 same t=0.09s rhf=1.0151 med_log2z=390.5 rels 0
+128b_n48_k0 1 fplll_bkz_20 same t=0.08s rhf=1.0122 med_log2z=336.1 rels 0
+128b_n48_k0 1 fplll_bkz_30 same t=0.29s rhf=1.0128 med_log2z=341.3 rels 0
+128b_n48_k0 1 fplll_bkz_40 same t=10.20s rhf=1.0119 med_log2z=333.9 rels 0
+128b_n48_k1 0 phase2_float_lll DIFF t=0.10s   rels 0
+128b_n48_k1 0 phase2_int_lll same t=4.59s rhf=1.0215 med_log2z=350.4 rels 0
+128b_n48_k1 0 fplll_lll same t=0.06s rhf=1.0182 med_log2z=393.3 rels 0
+128b_n48_k1 0 fplll_bkz_10 same t=0.05s rhf=1.0138 med_log2z=347.1 rels 0
+128b_n48_k1 0 fplll_bkz_20 same t=0.12s rhf=1.0129 med_log2z=402.3 rels 0
+128b_n48_k1 0 fplll_bkz_30 same t=0.29s rhf=1.0123 med_log2z=362.9 rels 0
+128b_n48_k1 0 fplll_bkz_40 same t=5.87s rhf=1.0128 med_log2z=401.2 rels 0
+128b_n48_k1 1 phase2_float_lll DIFF t=0.11s   rels 0
+128b_n48_k1 1 phase2_int_lll same t=4.79s rhf=1.0194 med_log2z=366.4 rels 0
+128b_n48_k1 1 fplll_lll same t=0.05s rhf=1.0178 med_log2z=418.4 rels 0
+128b_n48_k1 1 fplll_bkz_10 same t=0.06s rhf=1.0145 med_log2z=337.3 rels 0
+128b_n48_k1 1 fplll_bkz_20 same t=0.10s rhf=1.0127 med_log2z=341.9 rels 0
+128b_n48_k1 1 fplll_bkz_30 same t=0.25s rhf=1.0126 med_log2z=320.2 rels 0
+128b_n48_k1 1 fplll_bkz_40 same t=7.78s rhf=1.0126 med_log2z=365.3 rels 0
+128b_n48_k2 0 phase2_float_lll DIFF t=0.06s   rels 0
+128b_n48_k2 0 phase2_int_lll same t=3.68s rhf=1.0168 med_log2z=291.8 rels 0
+128b_n48_k2 0 fplll_lll same t=0.03s rhf=1.0147 med_log2z=305.9 rels 0
+128b_n48_k2 0 fplll_bkz_10 same t=0.07s rhf=1.0147 med_log2z=279.0 rels 0
+128b_n48_k2 0 fplll_bkz_20 same t=0.05s rhf=1.0122 med_log2z=291.4 rels 0
+128b_n48_k2 0 fplll_bkz_30 same t=0.17s rhf=1.0116 med_log2z=265.1 rels 0
+128b_n48_k2 0 fplll_bkz_40 same t=5.97s rhf=1.0116 med_log2z=259.2 rels 0
+128b_n48_k2 1 phase2_float_lll DIFF t=0.08s   rels 0
+128b_n48_k2 1 phase2_int_lll same t=3.79s rhf=1.0188 med_log2z=409.7 rels 0
+128b_n48_k2 1 fplll_lll same t=0.03s rhf=1.0146 med_log2z=347.2 rels 0
+128b_n48_k2 1 fplll_bkz_10 same t=0.06s rhf=1.0141 med_log2z=398.5 rels 0
+128b_n48_k2 1 fplll_bkz_20 same t=0.06s rhf=1.0120 med_log2z=318.4 rels 0
+128b_n48_k2 1 fplll_bkz_30 same t=0.14s rhf=1.0120 med_log2z=398.6 rels 0
+128b_n48_k2 1 fplll_bkz_40 same t=5.60s rhf=1.0120 med_log2z=346.0 rels 0
+rows 580 candidates 6708

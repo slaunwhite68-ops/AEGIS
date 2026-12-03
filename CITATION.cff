@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use AEGIS or its research results, please cite it as below."
+title: "AEGIS: cryptographic discovery, dependency mapping and post-quantum migration planning"
+version: 0.4.1
+date-released: 2026-12-03
+license: Apache-2.0
+authors:
+  - given-names: "Sarah"
+    family-names: "Lynne"
+    email: "slaunwhite68@gmail.com"

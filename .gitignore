@@ -1,0 +1,25 @@
+# build output (the Linux bundle is >100 MB, too big for git: attach it to a GitHub release instead)
+dist/
+dist_out/
+build/
+.build/
+*.tar.gz
+*.zip
+*.spec.bak
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.venv-build/
+.pytest_cache/
+.mypy_cache/
+
+# generated per build
+MANIFEST_SHA256.txt
+
+# local AEGIS data (scan results can be sensitive)
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+keys/

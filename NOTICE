@@ -1,0 +1,23 @@
+AEGIS — cryptographic discovery, dependency mapping and post-quantum migration planning
+Copyright 2026 Sarah Lynne <slaunwhite68@gmail.com>
+
+This product includes software developed by Sarah Lynne.
+
+If you redistribute this software or anything derived from it, in source or binary
+form, the Apache License 2.0 requires you to keep this NOTICE file (or its text)
+with your distribution and to credit the original author as above.
+
+Third-party software
+--------------------
+AEGIS uses, but does not include the source of, the following libraries, each
+under its own licence:
+  PySide6 / Qt for Python   LGPL-3.0 (The Qt Company)
+  matplotlib                matplotlib licence (PSF-based)
+  NumPy                     BSD-3-Clause
+  NetworkX                  BSD-3-Clause
+  cryptography              Apache-2.0 / BSD-3-Clause
+  ReportLab                 BSD-3-Clause
+The CycloneDX 1.6 JSON schema in schemas/cyclonedx-1.6/ is published by OWASP
+CycloneDX under the Apache-2.0 licence.
+Binary bundles built with PyInstaller also contain the Python runtime (PSF licence)
+and the Qt libraries (LGPL-3.0).

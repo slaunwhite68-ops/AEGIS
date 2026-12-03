@@ -1,0 +1,734 @@
+{
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.5",
+ "serialNumber": "urn:uuid:2727ed30-74a1-4ae4-9212-5d659f5a544c",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-03T14:43:19+00:00",
+  "tools": [
+   {
+    "vendor": "AEGIS",
+    "name": "tools/make_sbom.py",
+    "version": "0.4.1"
+   }
+  ],
+  "component": {
+   "type": "application",
+   "name": "AEGIS",
+   "version": "0.4.1",
+   "purl": "pkg:generic/aegis@0.4.1",
+   "bom-ref": "pkg:generic/aegis@0.4.1"
+  }
+ },
+ "components": [
+  {
+   "type": "library",
+   "name": "PySide6",
+   "version": "6.12.1",
+   "purl": "pkg:pypi/pyside6@6.12.1",
+   "bom-ref": "pkg:pypi/pyside6@6.12.1",
+   "licenses": [
+    {
+     "expression": "LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only"
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "2aa0c80e69b5854c0e8e5982fb288fdf13ebe526e27391bf968c5cdf80a524c0"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "PySide6_Essentials",
+   "version": "6.12.1",
+   "purl": "pkg:pypi/pyside6_essentials@6.12.1",
+   "bom-ref": "pkg:pypi/pyside6_essentials@6.12.1",
+   "licenses": [
+    {
+     "expression": "LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only"
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "7269e1ce47ea697da976a6c00576880a28897236f08ac4408369f144f9e9857f"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "shiboken6",
+   "version": "6.12.1",
+   "purl": "pkg:pypi/shiboken6@6.12.1",
+   "bom-ref": "pkg:pypi/shiboken6@6.12.1",
+   "licenses": [
+    {
+     "expression": "LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only"
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "7cfdcfc1e717d4801fb8942e0161023b9029cf531becf81d81a0abcc5219445e"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "PySide6_Addons",
+   "version": "6.12.1",
+   "purl": "pkg:pypi/pyside6_addons@6.12.1",
+   "bom-ref": "pkg:pypi/pyside6_addons@6.12.1",
+   "licenses": [
+    {
+     "expression": "LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only"
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "5f797e1576b0872a7a08c0be82eb45c66c2b482cf992a111af80a16cb5b29e87"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "PySide6_WebEngine",
+   "version": "6.12.1.140",
+   "purl": "pkg:pypi/pyside6_webengine@6.12.1.140",
+   "bom-ref": "pkg:pypi/pyside6_webengine@6.12.1.140",
+   "licenses": [
+    {
+     "expression": "LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only"
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "e4c1c484c3093aa7e34d759248bf6dbd63fc60fe7ed8314a990988394c7a6c09"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "PySide6_Pdf",
+   "version": "6.12.1.140",
+   "purl": "pkg:pypi/pyside6_pdf@6.12.1.140",
+   "bom-ref": "pkg:pypi/pyside6_pdf@6.12.1.140",
+   "licenses": [
+    {
+     "expression": "LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only"
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "80ce604f6e2abda0115c6d82ed6f51a0753a4f5fa1124b80b16a9c5f616ead8e"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "tomli",
+   "version": "2.5.0",
+   "purl": "pkg:pypi/tomli@2.5.0",
+   "bom-ref": "pkg:pypi/tomli@2.5.0",
+   "licenses": [
+    {
+     "expression": "MIT"
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "cb748e4f758bc8b8001ea0ada1e508994003b6c7e9222ccfebaee2f61d8ef27c"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "matplotlib",
+   "version": "3.11.2",
+   "purl": "pkg:pypi/matplotlib@3.11.2",
+   "bom-ref": "pkg:pypi/matplotlib@3.11.2",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "299f54e51f026491e10302b48d27c732fed759d8d3be60e34f1793b01f9cd576"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "contourpy",
+   "version": "1.4.0",
+   "purl": "pkg:pypi/contourpy@1.4.0",
+   "bom-ref": "pkg:pypi/contourpy@1.4.0",
+   "licenses": [
+    {
+     "expression": "BSD-3-Clause"
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "2aedb5c167597a84e169b1afece7c4d17148fe6fc2596e93b8194df2dd5e2004"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "numpy",
+   "version": "2.5.3",
+   "purl": "pkg:pypi/numpy@2.5.3",
+   "bom-ref": "pkg:pypi/numpy@2.5.3",
+   "licenses": [
+    {
+     "expression": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0"
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "7848a9f2af2a6623ba8660150359832f7a629f00ded5d9892d0860a754351ff9"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "cycler",
+   "version": "0.12.1",
+   "purl": "pkg:pypi/cycler@0.12.1",
+   "bom-ref": "pkg:pypi/cycler@0.12.1",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "cbcbee5f18d75bd4935199b135aa33c3ed62df14991110a35c428883798d7979"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "fonttools",
+   "version": "4.67.0",
+   "purl": "pkg:pypi/fonttools@4.67.0",
+   "bom-ref": "pkg:pypi/fonttools@4.67.0",
+   "licenses": [
+    {
+     "license": {
+      "name": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "9de9a4ad3f5bee088f8e9c8fbc0369f23230a022f7986ff9ecbbb35f30782cde"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "kiwisolver",
+   "version": "1.5.1",
+   "purl": "pkg:pypi/kiwisolver@1.5.1",
+   "bom-ref": "pkg:pypi/kiwisolver@1.5.1",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "5659866126146c2e0e0c50d9f11cdc9d7aa6ca182ff33e90159eb797cead4ce3"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "packaging",
+   "version": "26.4",
+   "purl": "pkg:pypi/packaging@26.4",
+   "bom-ref": "pkg:pypi/packaging@26.4",
+   "licenses": [
+    {
+     "expression": "Apache-2.0 OR BSD-2-Clause"
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "56836fba26ea1bb66549cf089a39f9e767932a7bcf7df414ac1b06689d00d79a"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "pillow",
+   "version": "13.0.0.post1",
+   "purl": "pkg:pypi/pillow@13.0.0.post1",
+   "bom-ref": "pkg:pypi/pillow@13.0.0.post1",
+   "licenses": [
+    {
+     "expression": "MIT-CMU"
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "e4b6feb741d3534e18ceabe650ffafdc468f648fc39cc2c961a5cf5ce9c80e6a"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "pyparsing",
+   "version": "3.3.3",
+   "purl": "pkg:pypi/pyparsing@3.3.3",
+   "bom-ref": "pkg:pypi/pyparsing@3.3.3",
+   "licenses": [
+    {
+     "expression": "MIT"
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "49cb8cb787acbf83bfc1edcb78d1be98da831eb08e93be0f5fe44755914cd780"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "python-dateutil",
+   "version": "2.9.0.post0",
+   "purl": "pkg:pypi/python-dateutil@2.9.0.post0",
+   "bom-ref": "pkg:pypi/python-dateutil@2.9.0.post0",
+   "licenses": [
+    {
+     "license": {
+      "name": "Dual License"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "e15e868a50b9c4e71df17b31369843617780146ac5adb1bbfdcced0ebe501824"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "six",
+   "version": "1.17.0",
+   "purl": "pkg:pypi/six@1.17.0",
+   "bom-ref": "pkg:pypi/six@1.17.0",
+   "licenses": [
+    {
+     "license": {
+      "name": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "d16e50f347969b1e1919fb0c88bac4b9c644f5305bcfcfb00f72b646dbd4065d"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "networkx",
+   "version": "3.7",
+   "purl": "pkg:pypi/networkx@3.7",
+   "bom-ref": "pkg:pypi/networkx@3.7",
+   "licenses": [
+    {
+     "expression": "BSD-3-Clause"
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "0403c7ac1516dc6dc03a4f0d8256c3b5d333c5721e6ab116c9f2b37fdeb6eb30"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "cryptography",
+   "version": "50.0.1",
+   "purl": "pkg:pypi/cryptography@50.0.1",
+   "bom-ref": "pkg:pypi/cryptography@50.0.1",
+   "licenses": [
+    {
+     "expression": "Apache-2.0 OR BSD-3-Clause"
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "7ab1ead99ccb58584efc331dd9874e4845092e9c73c14791f85e8934dd9b7e08"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "cffi",
+   "version": "2.1.1",
+   "purl": "pkg:pypi/cffi@2.1.1",
+   "bom-ref": "pkg:pypi/cffi@2.1.1",
+   "licenses": [
+    {
+     "expression": "MIT-0"
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "849d25a563c300019af69b83de85daa1dc4f89dbeedd1714869aab4705611e37"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "pycparser",
+   "version": "3.0",
+   "purl": "pkg:pypi/pycparser@3.0",
+   "bom-ref": "pkg:pypi/pycparser@3.0",
+   "licenses": [
+    {
+     "expression": "BSD-3-Clause"
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "e752c5c64ce06f508a80e0edeef0c165df849587b829cb9a7b7bb22ac43b0c7e"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "typing_extensions",
+   "version": "4.16.0",
+   "purl": "pkg:pypi/typing_extensions@4.16.0",
+   "bom-ref": "pkg:pypi/typing_extensions@4.16.0",
+   "licenses": [
+    {
+     "expression": "PSF-2.0"
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "9e07fea845cac76293d927afa7157a14ecba39b318bc8af236b8de530b7656c1"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "reportlab",
+   "version": "5.0.1",
+   "purl": "pkg:pypi/reportlab@5.0.1",
+   "bom-ref": "pkg:pypi/reportlab@5.0.1",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "0758952be9dc668f3ce2b0d177322bf102f50afdf9118dd0853ed20d9093daa5"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "charset-normalizer",
+   "version": "3.5.3",
+   "purl": "pkg:pypi/charset-normalizer@3.5.3",
+   "bom-ref": "pkg:pypi/charset-normalizer@3.5.3",
+   "licenses": [
+    {
+     "license": {
+      "name": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "0537b11500d7739f61fb28237c201a0b8aab32b2d2b99ab7a16eb99ff230acfa"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "fpylll",
+   "version": "0.6.4",
+   "purl": "pkg:pypi/fpylll@0.6.4",
+   "bom-ref": "pkg:pypi/fpylll@0.6.4",
+   "licenses": [
+    {
+     "license": {
+      "name": "GNU General Public License, version 2 or later"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "ed1cfcebe4f3f4cff3f70db51524b02dd4c3f638711ec3d1bc7fb46d67e11bf2"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "pyinstaller",
+   "version": "6.22.3",
+   "purl": "pkg:pypi/pyinstaller@6.22.3",
+   "bom-ref": "pkg:pypi/pyinstaller@6.22.3",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "e826332000908b4d8dbed7c41a8b720c00e6b0e76011c69b698c6894d1f29382"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "altgraph",
+   "version": "0.17.5",
+   "purl": "pkg:pypi/altgraph@0.17.5",
+   "bom-ref": "pkg:pypi/altgraph@0.17.5",
+   "licenses": [
+    {
+     "license": {
+      "name": "MIT"
+     }
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "fe4ad745a7801ac566e9f80f801b720414bb6fe91eac83d0f55e6d9a372177c9"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "pyinstaller-hooks-contrib",
+   "version": "2026.10",
+   "purl": "pkg:pypi/pyinstaller-hooks-contrib@2026.10",
+   "bom-ref": "pkg:pypi/pyinstaller-hooks-contrib@2026.10",
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "22fcaf1ff56eb4e29e8ee598e802febd45a3d040480c54ab87de034f37761f71"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "setuptools",
+   "version": "84.2.1",
+   "purl": "pkg:pypi/setuptools@84.2.1",
+   "bom-ref": "pkg:pypi/setuptools@84.2.1",
+   "licenses": [
+    {
+     "expression": "MIT"
+    }
+   ],
+   "hashes": [
+    {
+     "alg": "SHA-256",
+     "content": "81a0da9fcbc7eb3c740b63b0cb08ba90833a6e8f91d33d218535d159e9786c27"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "rsalab",
+   "version": "phase3",
+   "purl": "pkg:generic/rsalab@phase3",
+   "description": "in-repository research library (SOURCE/rsalab)",
+   "bom-ref": "pkg:generic/rsalab@phase3"
+  }
+ ],
+ "dependencies": [
+  {
+   "ref": "pkg:pypi/shiboken6@6.12.1",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:pypi/pyside6_essentials@6.12.1",
+   "dependsOn": [
+    "pkg:pypi/shiboken6@6.12.1"
+   ]
+  },
+  {
+   "ref": "pkg:pypi/pyside6_addons@6.12.1",
+   "dependsOn": [
+    "pkg:pypi/pyside6_essentials@6.12.1"
+   ]
+  },
+  {
+   "ref": "pkg:pypi/pyside6_webengine@6.12.1.140",
+   "dependsOn": [
+    "pkg:pypi/pyside6_addons@6.12.1"
+   ]
+  },
+  {
+   "ref": "pkg:pypi/pyside6_pdf@6.12.1.140",
+   "dependsOn": [
+    "pkg:pypi/pyside6_essentials@6.12.1"
+   ]
+  },
+  {
+   "ref": "pkg:pypi/tomli@2.5.0",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:pypi/pyside6@6.12.1",
+   "dependsOn": [
+    "pkg:pypi/pyside6_essentials@6.12.1",
+    "pkg:pypi/pyside6_addons@6.12.1",
+    "pkg:pypi/pyside6_webengine@6.12.1.140",
+    "pkg:pypi/pyside6_pdf@6.12.1.140",
+    "pkg:pypi/tomli@2.5.0"
+   ]
+  },
+  {
+   "ref": "pkg:pypi/numpy@2.5.3",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:pypi/contourpy@1.4.0",
+   "dependsOn": [
+    "pkg:pypi/numpy@2.5.3"
+   ]
+  },
+  {
+   "ref": "pkg:pypi/cycler@0.12.1",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:pypi/fonttools@4.67.0",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:pypi/kiwisolver@1.5.1",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:pypi/packaging@26.4",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:pypi/pillow@13.0.0.post1",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:pypi/pyparsing@3.3.3",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:pypi/six@1.17.0",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:pypi/python-dateutil@2.9.0.post0",
+   "dependsOn": [
+    "pkg:pypi/six@1.17.0"
+   ]
+  },
+  {
+   "ref": "pkg:pypi/matplotlib@3.11.2",
+   "dependsOn": [
+    "pkg:pypi/contourpy@1.4.0",
+    "pkg:pypi/cycler@0.12.1",
+    "pkg:pypi/fonttools@4.67.0",
+    "pkg:pypi/kiwisolver@1.5.1",
+    "pkg:pypi/numpy@2.5.3",
+    "pkg:pypi/packaging@26.4",
+    "pkg:pypi/pillow@13.0.0.post1",
+    "pkg:pypi/pyparsing@3.3.3",
+    "pkg:pypi/python-dateutil@2.9.0.post0"
+   ]
+  },
+  {
+   "ref": "pkg:pypi/networkx@3.7",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:pypi/pycparser@3.0",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:pypi/cffi@2.1.1",
+   "dependsOn": [
+    "pkg:pypi/pycparser@3.0"
+   ]
+  },
+  {
+   "ref": "pkg:pypi/typing_extensions@4.16.0",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:pypi/cryptography@50.0.1",
+   "dependsOn": [
+    "pkg:pypi/cffi@2.1.1",
+    "pkg:pypi/typing_extensions@4.16.0"
+   ]
+  },
+  {
+   "ref": "pkg:pypi/charset-normalizer@3.5.3",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:pypi/reportlab@5.0.1",
+   "dependsOn": [
+    "pkg:pypi/pillow@13.0.0.post1",
+    "pkg:pypi/charset-normalizer@3.5.3"
+   ]
+  },
+  {
+   "ref": "pkg:pypi/fpylll@0.6.4",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:pypi/altgraph@0.17.5",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:pypi/pyinstaller-hooks-contrib@2026.10",
+   "dependsOn": [
+    "pkg:pypi/packaging@26.4"
+   ]
+  },
+  {
+   "ref": "pkg:pypi/setuptools@84.2.1",
+   "dependsOn": []
+  },
+  {
+   "ref": "pkg:pypi/pyinstaller@6.22.3",
+   "dependsOn": [
+    "pkg:pypi/altgraph@0.17.5",
+    "pkg:pypi/packaging@26.4",
+    "pkg:pypi/pyinstaller-hooks-contrib@2026.10",
+    "pkg:pypi/setuptools@84.2.1"
+   ]
+  },
+  {
+   "ref": "pkg:generic/aegis@0.4.1",
+   "dependsOn": [
+    "pkg:pypi/pyside6@6.12.1",
+    "pkg:pypi/matplotlib@3.11.2",
+    "pkg:pypi/numpy@2.5.3",
+    "pkg:pypi/networkx@3.7",
+    "pkg:pypi/cryptography@50.0.1",
+    "pkg:pypi/reportlab@5.0.1",
+    "pkg:pypi/fpylll@0.6.4",
+    "pkg:pypi/pyinstaller@6.22.3",
+    "pkg:generic/rsalab@phase3"
+   ]
+  }
+ ]
+}

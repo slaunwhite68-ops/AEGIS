@@ -1,0 +1,51 @@
+test,ok,detail
+census_box_equals_census_0,True,box=18
+census_equals_bruteforce_0,True,census=18 brute=18 t=12.8s
+census_box_equals_census_1,True,box=24
+census_equals_bruteforce_1,True,census=24 brute=24 t=13.3s
+census_box_equals_census_2,True,box=10
+census_equals_bruteforce_2,True,census=10 brute=10 t=12.5s
+census_test_nonvacuous,True,total relations across trials=52
+phase2_float_lll_same_lattice_32b,True,"same_lattice=True (recorded, not required: float64 path known unreliable)"
+phase2_float_lll_exactCVP_le_babai_32b,True,
+phase2_float_lll_decodable_32b,True,
+phase2_int_lll_same_lattice_32b,True,
+phase2_int_lll_exactCVP_le_babai_32b,True,
+phase2_int_lll_decodable_32b,True,
+fplll_lll_same_lattice_32b,True,
+fplll_lll_exactCVP_le_babai_32b,True,
+fplll_lll_decodable_32b,True,
+fplll_bkz_10_same_lattice_32b,True,
+fplll_bkz_10_exactCVP_le_babai_32b,True,
+fplll_bkz_10_decodable_32b,True,
+fplll_bkz_20_same_lattice_32b,True,
+fplll_bkz_20_exactCVP_le_babai_32b,True,
+fplll_bkz_20_decodable_32b,True,
+phase2_float_lll_same_lattice_48b,True,"same_lattice=True (recorded, not required: float64 path known unreliable)"
+phase2_float_lll_exactCVP_le_babai_48b,True,
+phase2_float_lll_decodable_48b,True,
+phase2_int_lll_same_lattice_48b,True,
+phase2_int_lll_exactCVP_le_babai_48b,True,
+phase2_int_lll_decodable_48b,True,
+fplll_lll_same_lattice_48b,True,
+fplll_lll_exactCVP_le_babai_48b,True,
+fplll_lll_decodable_48b,True,
+fplll_bkz_10_same_lattice_48b,True,
+fplll_bkz_10_exactCVP_le_babai_48b,True,
+fplll_bkz_10_decodable_48b,True,
+fplll_bkz_20_same_lattice_48b,True,
+fplll_bkz_20_exactCVP_le_babai_48b,True,
+fplll_bkz_20_decodable_48b,True,
+exact_topk_top1_is_cvp_32b,True,
+exact_topk_sorted_consistent_32b,True,K=300 vs prefix of K=600
+exact_topk_decodable_32b,True,
+support_exclusion_lemma_32b,True,
+exact_topk_top1_is_cvp_48b,True,
+exact_topk_sorted_consistent_48b,True,K=300 vs prefix of K=600
+exact_topk_decodable_48b,True,
+support_exclusion_lemma_48b,True,
+exact_topk_top1_is_cvp_64b,True,
+exact_topk_sorted_consistent_64b,True,K=300 vs prefix of K=600
+exact_topk_decodable_64b,True,
+support_exclusion_lemma_64b,True,
+ht_density_accuracy,True,ratio=1.0326
